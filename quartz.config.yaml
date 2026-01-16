@@ -1,5 +1,14 @@
 # yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
 extends: default
+configuration:
+  pageTitle: Photon
+  baseUrl: yigal100.github.io/photon
+  ignorePatterns:
+    - private
+    - templates
+    - .obsidian
+    - "**/drafts"
+    - "**/Drafts"
 plugins:
   - source: "@quartz-community/explicit-publish"
     enabled: true
@@ -7,6 +16,20 @@ plugins:
     enabled: true
   - source: "@quartz-community/comments"
     enabled: true
+    options:
+      provider: giscus
+      options:
+        repo: yigal100/photon
+        repoId: R_kgDOQOwX7w
+        category: Announcements
+        categoryId: DIC_kwDOQOwX784CxacN
+        lang: en
+        inputPosition: top
+  - source: "@quartz-community/footer"
+    options:
+      links:
+        GitHub: https://github.com/yigal100/photon
+        Discord Community: null
   - source: "@quartz-community/recent-notes"
     enabled: true
   - source: "@quartz-community/stacked-pages"
