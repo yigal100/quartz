@@ -1,0 +1,24 @@
+# yaml-language-server: $schema=./quartz/plugins/quartz-plugins.schema.json
+extends: default
+plugins:
+  - source: "@quartz-community/explicit-publish"
+    enabled: true
+  - source: "@quartz-community/tag-list"
+    enabled: true
+  - source: "@quartz-community/comments"
+    enabled: true
+  - source: "@quartz-community/recent-notes"
+    enabled: true
+  - source: "@quartz-community/stacked-pages"
+    enabled: true
+  - source: github:quartz-community/tui
+    enabled: true
+    options: {}
+    order: 50
+  - source: "@quartz-community/obsidian-plugin-excalidraw"
+    enabled: true
+    options:
+      enableInteraction: true
+      darkMode: auto
+      exportPadding: 20
+    order: 50
